@@ -6,7 +6,7 @@ font-family = JetBrainsMono Nerd Font
 font-size = 13
 
 # Theme
-theme = Kanagawa
+theme = Kanagawa Wave
 
 # Padding
 window-padding-x = 8
@@ -24,4 +24,4 @@ confirm-close-surface = false
 
 # Tab navigation
 keybind = cmd+arrow_right=next_tab
-keybind = cmd+arrow_left=prev_tab
+keybind = cmd+arrow_left=previous_tab
