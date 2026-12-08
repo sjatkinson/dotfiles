@@ -11,6 +11,7 @@ fi
 PACKAGES=(
   tmux
   ghostty
+  rex
 )
 
 for pkg in "${PACKAGES[@]}"; do
